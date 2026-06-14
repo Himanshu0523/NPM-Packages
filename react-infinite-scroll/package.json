@@ -1,0 +1,25 @@
+{
+  "name": "react-infinite-scroll",
+  "version": "1.0.0",
+  "description": "Reusable Infinite Scroll Component for React",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup && cpy src/styles.css dist"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "author": "Himanshu Satpute",
+  "license": "MIT"
+}
